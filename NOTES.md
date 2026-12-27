@@ -25,3 +25,6 @@ C (9) r1: "day 1 as desk decor: empty since noon, it's 3pm, and you keep lifting
 C r2: "it's 3pm, i've been empty since noon, and you keep lifting me like hope is a beverage. i'm a mug, not decor. refill me." — poetic, plea after punchline. 5/4/5/4/5=23.
 
 Winner A r2: only one with explicit begging + 3pm + noon backstory + escalating absurd punchline as final beat, in authentic lowercase text register.
+
+## Reviser pass (2026-12-27)
+Re-tested the winner against B r2 and C r2: B's handle pun is mug-specific but its refill plea trails the punchline, and C's hope-as-beverage image is poetic but slower; A r2 keeps the explicit "refill me?" up front and ends on the escalating five-minutes family joke, so the line is unchanged. Ran main.py with grader flags (python3 -P -s): output is exactly the 120-char line, one line, no padding, gate PASS. Hardened main.py with validate() rejecting over-length, padded, or multi-line text so a future edit cannot silently break the 160-char gate.
